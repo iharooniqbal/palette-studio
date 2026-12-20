@@ -1,0 +1,1 @@
+{"name":"palette-studio","version":"1.0.0","description":"Colour palettes, WCAG contrast, shade scales, colour-blindness preview and image palettes","license":"MIT","scripts":{"test":"node tests/run.js","build":"python build.py"}}

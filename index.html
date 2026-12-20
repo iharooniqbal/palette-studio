@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palette Studio: colour palettes, contrast checks and shade scales</title>
+<meta name="description" content="Generate colour palettes, check WCAG contrast, build shade scales, simulate colour blindness and pull colours from images. Works offline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("palette:theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="#/">Palette<span>Studio</span></a>
+<nav class="nav" aria-label="Main"><a href="#/generate" data-r="generate" aria-current="true">Generate</a><a href="#/contrast" data-r="contrast" aria-current="false">Contrast</a><a href="#/scale" data-r="scale" aria-current="false">Shades</a><a href="#/image" data-r="image" aria-current="false">From image</a><a href="#/saved" data-r="saved" aria-current="false">Saved</a></nav>
+<button class="btn sm" id="tg" type="button" aria-label="Switch light and dark theme">Theme</button></header>
+<main id="app"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/util.js"></script>
+<script src="js/rng.js"></script>
+<script src="js/color.js"></script>
+<script src="js/contrast.js"></script>
+<script src="js/harmony.js"></script>
+<script src="js/scale.js"></script>
+<script src="js/cvd.js"></script>
+<script src="js/extract.js"></script>
+<script src="js/exporters.js"></script>
+<script src="js/samples.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/views.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
